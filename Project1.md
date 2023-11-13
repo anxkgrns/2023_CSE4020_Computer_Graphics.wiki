@@ -1,6 +1,5 @@
 **Computer Graphics Project 1: Basic OpenGL viewer**
 
-2021076308 박민우 
 
 1. 기본 화면 
 
