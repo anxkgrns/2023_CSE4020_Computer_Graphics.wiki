@@ -1,6 +1,3 @@
-Computer Graphics Project 1: Basic OpenGL viewer
-===
-
 
 ## 1. 기본 화면 
 
